@@ -6,7 +6,7 @@ import { Textarea } from '../ui/textarea';
 import { Label } from '../ui/label';
 import { RadioGroup, RadioGroupItem } from '../ui/radio-group';
 import { CheckCircle2 } from 'lucide-react';
-import { toast } from '../ui/use-toast';
+import { toast } from '../../hooks/use-toast';
 
 const RSVPSection = ({ guestName }) => {
   const [formData, setFormData] = useState({
